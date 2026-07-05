@@ -1,13 +1,19 @@
 <h2 style="margin-top:50px;">Experience</h2>
 
 <div>
-<strong>[Mar/2025 - present] Professor at the Federal University of Sergipe, Brazil</strong><br>
-Theory of Computation and Algorithms
+<strong>[Dec/2025 - present] Applied Scientist II at Amazon, Vancouver, Canada </strong><br>
+FO - SCOT
+</div>
+
+<div style="margin-top:20px;">
+<strong>[Mar/2025 - Dec/2025] Professor at the Federal University of Sergipe, Brazil</strong><br>
+Theory of Computation and Algorithms<br>
+Courses taught: Design and Analysis of Algorithms, Data Structures, and Imperative Programming.
 </div>
 
 <div style="margin-top:20px;">
 <strong>[Oct/2024 - Jan/2025] Applied Scientist Intern at Amazon, Bellevue, US</strong><br>
-Fulfillment Optimization
+FO - SCOT
 </div>
 
 <div style="margin-top:20px;">

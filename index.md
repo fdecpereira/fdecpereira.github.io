@@ -18,4 +18,4 @@ layout: homepage
 
 {% include_relative _includes/services.md %}
 
-{% include_relative _includes/address.md %}
+<!-- {% include_relative _includes/address.md %} -->

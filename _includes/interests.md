@@ -1,3 +1,3 @@
 <h2 style="margin-top:50px;"> Research Interests</h2>
 
-Operations Research, Combinatorial Optimization, Integer Programming, Constraint Programming, Metaheuristics, Matheuristics, Theory of Computation, NP-completeness and Algorithmic Complexity.
+My research interests cover combinatorial optimization, operations research, and theoretical computer science. I am particularly interested in exact algorithms based on mathematical programming, including linear, integer, and constraint programming, as well as heuristic approaches such as metaheuristics and matheuristics. My master's and doctoral research focused on combinatorial optimization problems involving information diffusion in online social networks.

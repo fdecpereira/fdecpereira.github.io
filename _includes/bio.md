@@ -1,3 +1,7 @@
 ## Bio
 
-I am currently a professor in the Department of Computing (DCOMP) at the <a href="https://en.ufs.br/pagina/21114" target="_blank">Federal University of Sergipe (UFS)</a>. In my ongoing research, I study combinatorial optimization problems related to the spread of information on social networks. In particular, I work on designing mathematical formulations, exact algorithms and heuristics for the problems I investigate.
+I am an Applied Scientist at Amazon in Vancouver, Canada. As a member of the Fulfillment Optimization (FO) team within the <a href="https://www.amazon.science/tag/supply-chain-optimization-technologies" target="_blank">Supply Chain Optimization Technologies (SCOT)</a> organization, I design and develop optimization algorithms to improve the efficiency and effectiveness of Amazon's logistics network, helping customers receive their orders faster and at lower cost.
+
+I hold an MSc and a PhD in Computer Science from the <a href="https://ic.unicamp.br/en/" target="_blank">Institute of Computing (IC)</a> at the <a href="https://www.unicamp.br/en/" target="_blank">University of Campinas (UNICAMP)</a>, where I specialized in Combinatorial Optimization. During my graduate studies, I was a member of the <a href="https://loco.ic.unicamp.br/" target="_blank">Laboratory of Optimization and Combinatorics (LOCo)</a>. I also hold a BSc in Computer Science from the <a href="https://en.ufs.br/pagina/21114" target="_blank">Federal University of Sergipe (UFS)</a>.
+
+Before joining Amazon, I was an Assistant Professor in the Department of Computing at UFS, in the area of Theory of Computation and Algorithms.
