@@ -1,6 +1,12 @@
 <h2 style="margin-top:50px;">Publications</h2>
 
 <div>
+<strong><a href="https://doi.org/10.59254/sbpo-2026-232452" target="_blank">[2026] Optimal Order Selection Problem: Subproblems Complexity and Integer Programming Based Approaches</a></strong><br>
+Antônio F. dos S. Reis, Lais S. de Souza, <strong>Felipe de C. Pereira</strong>, and Breno P. Ribeiro<br>
+<em>Conference: LVIII Brazilian Symposium on Operations Research (SBPO 2026)</em><br>
+</div>
+
+<div style="margin-top:20px;">
 <strong><a href="https://doi.org/10.5753/etc.2025.9069" target="_blank">[2025] A Lagrangian Relaxation for the Generalized Target Set Selection Problem</a></strong><br>
 <strong>Felipe de C. Pereira</strong>, Pedro J. de Rezende, and Tallys Yunes<br>
 <em>Conference: X Theory of Computation Meeting of the Brazilian Computer Society (ETC/CSBC 2025)</em><br>

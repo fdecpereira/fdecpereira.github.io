@@ -5,6 +5,10 @@ Reviewer for the <a href="https://pubsonline.informs.org/journal/ijoc" target="_
 </div>
 
 <div style="margin-top:15px;">
+Reviewer for the <a href="https://onlinelibrary.wiley.com/journal/14753995" target="_blank">International Transactions in Operational Research</a> (1 paper)
+</div>
+
+<div style="margin-top:15px;">
 Reviewer for the <a href="https://link.springer.com/journal/10732" target="_blank">Journal of Heuristics</a> (1 paper)
 </div>
 

@@ -9,15 +9,16 @@ Team: <strong>Felipe de C. Pereira</strong>, Ana P. S. Dantas and Klairton de L.
 Category: Master's theses<br>
 
 <strong>[2017] Honorable Mention in the ACM ICPC - Brazilian Finals</strong><br>
-Team: Marina V. A. Reis, João V. R. Viana and <strong>Felipe de C. Pereira</strong><br>
+Team: <strong>Felipe de C. Pereira</strong>, Marina V. A. Reis, and João V. R. Viana<br>
 Coach: André B. de Carvalho
 
 <strong>[2016] Honorable Mention in the ACM ICPC - Brazilian First Phase</strong><br>
-Team: José C. A. Júnior, Adam L. P. da Silva, and <strong>Felipe de C. Pereira</strong><br>
-Coach: Beatriz T. Andrade | Co-coach: Gilberto A. dos Santos
+Team: <strong>Felipe de C. Pereira</strong> Adam L. P. da Silva, and José C. A. Júnior, <br>
+Coach: Beatriz T. Andrade<br>
+Co-coach: Gilberto A. dos Santos
 
 <strong>[2015] Honorable Mention in the ACM ICPC - Brazilian First Phase</strong><br>
-Team: Adam L. P. da Silva, Marina V. A. Reis and <strong>Felipe de C. Pereira</strong><br>
+Team:  <strong>Felipe de C. Pereira</strong>, Adam L. P. da Silva, and Marina V. A. Reis<br>
 Coach: Beatriz T. Andrade
 
 <strong>[2018] Third-place prize in the Programming Contest of the XVIII Escola Regional de Computação Bahia, Alagoas e Sergipe (ERBASE 2018)</strong><br>
